@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hadiaxiomstudios.github.io/axiom-cinema/sitemap.xml
