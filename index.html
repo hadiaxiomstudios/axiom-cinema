@@ -219,7 +219,7 @@ footer a{color:#e6c34a;text-decoration:none}
 <p>© 2026 Axiom Studios, Karachi, Pakistan</p></footer>
 <script>
 let DATA=[];
-const CATALOG_BASE='';
+const CATALOG_BASE='https://axiomcinema.com/';
 async function loadCatalog(){const files=['catalog-movies.json','catalog-pakistani.json','catalog-indian.json'];try{const parts=await Promise.all(files.map(f=>fetch(CATALOG_BASE+f).then(r=>{if(!r.ok)throw new Error(f);return r.json();})));DATA=[].concat(...parts);filtered=DATA;applyFilter();}catch(e){document.getElementById('showing').textContent='Catalog load nahi hua — internet check karke page refresh karein.';}};
 let cat='All',shown=60,rowLimit=12,filtered=DATA,query='';
 const grid=document.getElementById('grid');
