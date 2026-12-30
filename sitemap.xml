@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://axiomcinema.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://axiomcinema.com/</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://axiomcinema.com/english-movies.html</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://axiomcinema.com/hindi-movies.html</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://axiomcinema.com/hindi-dubbed-movies.html</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://axiomcinema.com/pakistani-dramas.html</loc><changefreq>weekly</changefreq></url>
+<url><loc>https://axiomcinema.com/indian-dramas.html</loc><changefreq>weekly</changefreq></url>
 </urlset>
